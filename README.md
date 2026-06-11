@@ -287,6 +287,3 @@ If you use this implementation, please cite the original paper:
 
 ---
 
-## License
-
-MIT License. See `LICENSE` for details.
