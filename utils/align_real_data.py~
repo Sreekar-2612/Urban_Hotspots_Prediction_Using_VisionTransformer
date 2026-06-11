@@ -1,0 +1,65 @@
+import os
+import glob
+from utils.data_io import align_rasters,save_geotiff
+
+def main():
+	raw_dir = "data/raw"
+	unaligned_dir = os.path.join(raw_dir,"unaligned")
+	
+	if not os.path.exists(unaligned_dir):
+		print(f"PLease create the directory '{unaligned_dir}' and place your donwloaded GeoTiff files here")
+		print("Required files:")
+		print(" - band_green.tif")
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		print
+	
+	
+	
+	
+	
